@@ -54,9 +54,9 @@ I take LLM applications from business need to production: scoping, guardrails, t
 | Project | What it shows |
 |---|---|
 | [**Taxi Streaming Pipeline**](https://github.com/HRyoussef/taxi-streaming-pipeline) | Kafka + Spark Structured Streaming + HDFS on 1M+ NYC taxi rides; Lambda / Kappa / Lakehouse comparison |
-| **DataProphet ML API** *(add link)* | End-to-end MLOps: FastAPI, MLflow, Airflow, Prometheus/Grafana, 7 Docker Compose services |
-| **IndusFlow Analytics** *(add link)* | Predictive-maintenance Big Data platform: Kafka, Spark, PostgreSQL, Grafana |
-| **TripMate Agent** *(add link)* | LangGraph multi-agent pipeline with MCP servers, FastAPI, GraphQL |
+| [**DataProphet ML API**](https://github.com/HRyoussef/DataProphet_ML_API) | End-to-end MLOps: FastAPI, MLflow, Airflow, Prometheus/Grafana, 7 Docker Compose services |
+| [**IndusFlow Analytics**](https://github.com/HRyoussef/indusflow-analytics) | Predictive-maintenance Big Data platform: Kafka, Spark, PostgreSQL, Grafana |
+| [**TripMate Agent**](https://github.com/HRyoussef/tripmate-agent) | LangGraph multi-agent pipeline with MCP servers, FastAPI, GraphQL |
 
 > Work done for clients (APICIL, DagSystem) is private; details are on my LinkedIn.
 
